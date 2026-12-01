@@ -24,13 +24,29 @@ It is made for people who are not sound designers: everything starts from styles
 
 ## Install
 
-MusicVisor runs on Windows 10 and 11 (64-bit). The download is a zip with two forms of the same instrument and the folder of sounds:
+MusicVisor runs on Windows 10 and 11 (64-bit) and on Linux (64-bit). There is one zip for each; both hold two forms of the same instrument and the folder of sounds.
+
+### Windows
 
 1. Copy the `Sounds` folder to `Documents\MusicVisor\Sounds`. It holds the recorded instruments and drum kits, and both forms of MusicVisor find it there. (The standalone application also finds a `Sounds` folder kept next to it.)
 2. **MusicVisor.exe** is the standalone application. Keep it anywhere and start it.
 3. **MusicVisor.vst3** is the same instrument inside a music program (a DAW). Copy it to `C:\Program Files\Common Files\VST3`, then let the program scan for plug-ins. Inside a DAW, the program plays and records the music; the window buttons and the sound card settings belong to the host.
 
 The first time you start MusicVisor.exe, Windows may say **Windows protected your PC**, because the program is new to it. Click **More info**, then **Run anyway**.
+
+### Linux
+
+Unzip the download, open a terminal in the folder and run `./install.sh`. For your user only (no administrator password), it copies:
+
+1. the `Sounds` folder to `~/Documents/MusicVisor/Sounds` (your Documents folder, whatever its name in your language), where both forms of MusicVisor find it;
+2. **MusicVisor.vst3** to `~/.vst3`, where Linux DAWs (Reaper, Bitwig, Ardour and others) look for VST3 plug-ins;
+3. the standalone application **MusicVisor** to `~/.local/bin`, with an entry in your applications menu.
+
+You can also start `./MusicVisor` straight from the unzipped folder: it finds the `Sounds` folder next to it. `./install.sh --uninstall` removes everything again; your songs and settings stay.
+
+It needs glibc 2.35 or newer (Ubuntu 22.04, Linux Mint 21, Debian 12, Fedora 36, Arch, or newer), an X11 or Wayland desktop, and ALSA or JACK (PipeWire systems provide both). See [Limits and problems](limits.html#linux) for MP3 export and the AI keys.
+
+### First start
 
 The first time you start the standalone application, open **Options › Sound card and MIDI keyboard...** and choose your output and, if you have one, your MIDI keyboard. See [The window](window.html#options).
 

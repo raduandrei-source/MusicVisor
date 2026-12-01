@@ -41,7 +41,7 @@ The window remembers the format, the quality and the choice of files.
 
 ## Start from a recording
 
-**Project › Take tempo, key and drum rhythm from an audio file...** reads a recording (WAV, MP3, FLAC, AIFF, OGG, M4A or WMA) and sets:
+**Project › Take tempo, key and drum rhythm from an audio file...** reads a recording (WAV, MP3, FLAC, AIFF, OGG, M4A or WMA; on Linux WAV, MP3, FLAC, AIFF or OGG) and sets:
 
 - the **tempo** and the swing,
 - the **key** (major or minor),
@@ -52,7 +52,7 @@ A short report says what was found. Everything else is newly written: nothing is
 
 ## Where things are kept
 
-All in `Documents\MusicVisor` (**Options › Open the MusicVisor folder**):
+All in `Documents\MusicVisor` (on Linux `~/Documents/MusicVisor`; **Options › Open the MusicVisor folder**):
 
 | Folder | What is in it |
 |---|---|
@@ -64,5 +64,5 @@ All in `Documents\MusicVisor` (**Options › Open the MusicVisor folder**):
 | `Instruments` | Instruments you saved with **Save as instrument** |
 | `Studios` | Studios you saved with **Save studio as...** |
 | `Skins` | Your own skins (`.json`) |
-| `Assistant` | The assistant's settings and the encrypted keys |
+| `Assistant` | The assistant's settings and the encrypted keys (on Linux the keys are kept in `~/.config/MusicVisor` instead: see [Limits](limits.html#linux)) |
 | `Sounds` | The sound library (recorded instruments and drum kits). The VST3 plug-in finds it only here |

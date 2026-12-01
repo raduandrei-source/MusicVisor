@@ -22,7 +22,7 @@ The assistant changes the song from a sentence you write, in any language: *"mak
 
 1. Choose the **AI service**.
 2. Paste your **API key** (or, for a local model, check the **Address**). Change **Model** if you want another one.
-3. Press **Save**. The key is stored encrypted for your Windows user, and the field is emptied; it then says *a key is saved*. To replace it, paste a new one and press **Save** again.
+3. Press **Save**. The key is stored encrypted for your Windows user (on Linux, in a file in `~/.config/MusicVisor` that only your user can read; see [Limits](limits.html#linux)), and the field is emptied; it then says *a key is saved*. To replace it, paste a new one and press **Save** again.
 
 The online services charge your account for each request.
 
