@@ -35,7 +35,13 @@
 
   <aside class="side" id="side" aria-label="Guide contents">
     <div class="side-in">
-      <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <div class="brand-row">
+        <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <button class="theme-btn square" type="button" aria-label="Switch theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
       <p class="ver">User guide · version {{ site.version }}</p>
       <div class="search" role="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg>
@@ -57,13 +63,6 @@
         {%- endfor %}
         </ul>
       </nav>
-      <div class="side-foot">
-        <button class="theme-btn wide" type="button" aria-label="Switch theme">
-          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
-          <span class="theme-txt">Light theme</span>
-        </button>
-      </div>
     </div>
   </aside>
   <div class="scrim" id="scrim" hidden></div>

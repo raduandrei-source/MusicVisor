@@ -38,7 +38,8 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 .toc a { display: block; padding: 3px 0 3px 10px; font: 400 0.86rem/1.35 var(--f-body); color: var(--muted); text-decoration: none; }
 .toc a:hover, .toc a.on { color: var(--ink); }
 .toc a.on { font-weight: 600; }
-.side-foot { margin-top: auto; padding-top: 18px; }
+.brand-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.theme-btn.square { width: 36px; height: 36px; padding: 0; justify-content: center; flex: none; }
 .theme-btn { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; background: transparent; color: var(--ink);
   border: 1.5px solid var(--rule); border-radius: 3px; padding: 7px 12px; font: 500 0.78rem var(--f-mono); letter-spacing: 0.05em; }
 .theme-btn:hover { border-color: var(--accent); color: var(--accent); }
