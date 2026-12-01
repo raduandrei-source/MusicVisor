@@ -21,7 +21,8 @@ title: Limits and problems
 | The keyboard plays, but I hear two sounds | Switch **Local Control** off on your keyboard, so only MusicVisor sounds |
 | The keyboard does nothing | **Options › Sound card and MIDI keyboard...**: tick your keyboard under MIDI inputs. The **My sound** tab shows the last note that arrived |
 | A knob of my keyboard moves the wrong control | Right-click the control, **Clear MIDI mapping**, then [MIDI Learn](window.html#midi-learn) again |
-| Only synth sounds, no recorded instruments | The `Sounds` folder is missing. Put it next to `MusicVisor.exe` or in `Documents\MusicVisor\Sounds` |
+| Only synth sounds, no recorded instruments | The `Sounds` folder is missing. Copy it to `Documents\MusicVisor\Sounds` (the standalone application also finds it next to `MusicVisor.exe`; the VST3 plug-in only in Documents) |
+| "Windows protected your PC" when starting MusicVisor.exe | Click **More info**, then **Run anyway**. Windows shows this for new programs it does not know yet |
 | A part is missing from the exported files | It is muted. Press **Unmute all** in the Export window |
 | Generate changed a part I wanted to keep | Press **Lock** on that part's tab before you generate. **Ctrl+Z** brings the old song back |
 | Changing the key (or scale, or cycle) rewrote my song | These settings write the song again, including locked parts. **Ctrl+Z**, or **Project › Versions of this song** |

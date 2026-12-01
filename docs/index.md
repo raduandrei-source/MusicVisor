@@ -24,10 +24,13 @@ It is made for people who are not sound designers: everything starts from styles
 
 ## Install
 
-MusicVisor runs on Windows 10 and 11 (64-bit). It comes in two forms built from the same code:
+MusicVisor runs on Windows 10 and 11 (64-bit). The download is a zip with two forms of the same instrument and the folder of sounds:
 
-- **MusicVisor.exe**, the standalone application. Keep the `Sounds` folder next to it (or put it in `Documents\MusicVisor\Sounds`): it holds the recorded instruments and drum kits.
-- **MusicVisor.vst3**, the same instrument inside a music program (a DAW). Copy it to `C:\Program Files\Common Files\VST3`, then let the program scan for plug-ins. Inside a DAW, the program plays and records the music; the window buttons and the sound card settings belong to the host.
+1. Copy the `Sounds` folder to `Documents\MusicVisor\Sounds`. It holds the recorded instruments and drum kits, and both forms of MusicVisor find it there. (The standalone application also finds a `Sounds` folder kept next to it.)
+2. **MusicVisor.exe** is the standalone application. Keep it anywhere and start it.
+3. **MusicVisor.vst3** is the same instrument inside a music program (a DAW). Copy it to `C:\Program Files\Common Files\VST3`, then let the program scan for plug-ins. Inside a DAW, the program plays and records the music; the window buttons and the sound card settings belong to the host.
+
+The first time you start MusicVisor.exe, Windows may say **Windows protected your PC**, because the program is new to it. Click **More info**, then **Run anyway**.
 
 The first time you start the standalone application, open **Options › Sound card and MIDI keyboard...** and choose your output and, if you have one, your MIDI keyboard. See [The window](window.html#options).
 

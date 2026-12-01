@@ -65,4 +65,4 @@ All in `Documents\MusicVisor` (**Options › Open the MusicVisor folder**):
 | `Studios` | Studios you saved with **Save studio as...** |
 | `Skins` | Your own skins (`.json`) |
 | `Assistant` | The assistant's settings and the encrypted keys |
-| `Sounds` | Optional: a place for the sound library, if it is not next to the program |
+| `Sounds` | The sound library (recorded instruments and drum kits). The VST3 plug-in finds it only here |
