@@ -1,0 +1,24 @@
+title: MusicVisor
+description: "A music generator for Windows: pick a style, press Generate, then shape the song part by part."
+version: 0.1.0
+theme_key: musicvisor-docs-theme
+markdown: kramdown
+kramdown:
+  auto_ids: true
+nav:
+  - title: Overview
+    url: /
+  - title: The window
+    url: /window.html
+  - title: Song and Timeline
+    url: /song.html
+  - title: Drums and instruments
+    url: /instruments.html
+  - title: Transitions, Effects, My sound
+    url: /sound.html
+  - title: AI assistant
+    url: /assistant.html
+  - title: Projects and export
+    url: /files.html
+  - title: Limits and problems
+    url: /limits.html

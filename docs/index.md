@@ -1,0 +1,55 @@
+---
+layout: page
+title: MusicVisor
+---
+
+MusicVisor writes whole songs for you. Pick a style, press **Generate**, and you get drums, bass, chords, a melody and a pad, arranged in sections from intro to outro. Then you change what you want, part by part, or play along on a MIDI keyboard.
+
+It is made for people who are not sound designers: everything starts from styles, presets and instruments that already sound right. The detailed sound editor is hidden until you ask for it.
+
+<figure class="screen"><img class="for-dark" src="img/song-studio.webp" alt="MusicVisor, Song tab, Studio skin" width="1400" height="778"><img class="for-light" src="img/song-paper.webp" alt="MusicVisor, Song tab, Paper skin" width="1400" height="778"><figcaption>The Song tab. On the dark theme of this guide the pictures show the Studio skin, on the light theme the Paper skin.</figcaption></figure>
+
+## What you get
+
+- **18 styles**: Nu-Disco, Synthwave, Lo-fi, Techno, Ambient, Melodic House, Deep House, Afro House, Drum and Bass, Hip-Hop, Trap, Reggaeton, Funk, Downtempo, Synth-pop, Dub, Latin, Dubstep. Each has three substyles.
+- **Five parts**: Drums, Bass, Chords, Lead and Pad, each on its own tab, plus extra instruments you add on the Timeline.
+- **Song structure** in sections (Intro, Verse, Chorus, Bridge, Outro) with 21 kinds of hand-over between them: fills, build-ups, risers, drops, tape stops and more.
+- **Rhythm cycles** of 6, 7, 8, 10 or 12 beats, and traditional cycles from India, West Africa and Japan.
+- **Recorded instruments** (51, from piano and strings to kalimba, mbira and didgeridoo), **drum kits**, and a built-in **FM synthesizer** that also reads DX7 sound banks (`.syx`).
+- **Effects** for the whole mix, and effects that change one part for a few bars on the Timeline.
+- **Export** to WAV, FLAC, MP3, OGG or AIFF, with one file per instrument if you want them.
+- **MIDI keyboard** support with MIDI Learn: connect any knob of your keyboard to any control.
+- An **AI assistant** <span class="tag">Experimental</span> that makes changes you describe in your own words.
+- **Skins**: Midnight, Studio, Paper, Black Paper, Terminal, Pixel, and your own.
+
+## Install
+
+MusicVisor runs on Windows 10 and 11 (64-bit). It comes in two forms built from the same code:
+
+- **MusicVisor.exe**, the standalone application. Keep the `Sounds` folder next to it (or put it in `Documents\MusicVisor\Sounds`): it holds the recorded instruments and drum kits.
+- **MusicVisor.vst3**, the same instrument inside a music program (a DAW). Copy it to `C:\Program Files\Common Files\VST3`, then let the program scan for plug-ins. Inside a DAW, the program plays and records the music; the window buttons and the sound card settings belong to the host.
+
+The first time you start the standalone application, open **Options › Sound card and MIDI keyboard...** and choose your output and, if you have one, your MIDI keyboard. See [The window](window.html#options).
+
+## Your first song in four steps
+
+1. On the **Song** tab, choose a **Style**. The tempo, swing and instruments follow the style.
+2. Press **Generate**. A new song is written: every part, every section.
+3. Press **Play** (or the space bar). Click a section in the coloured bar at the top to jump there.
+4. Not quite right? Press **Generate** again, or open one part's tab and press **New pattern** to rewrite only that part. **Lock** keeps a part you like when you generate again.
+
+When you like it, save it with **Project › Save project as...** (Ctrl+S) and use **Export** to make audio files. Every generated song is also kept automatically under **Project › Earlier generated songs**.
+
+## Where to read next
+
+- [The window](window.html): the top bar, the tabs, the section bar, the keyboard, skins, MIDI Learn and shortcuts.
+- [Song and Timeline](song.html): style, key, cycle, structure, and the whole song as rows of instruments with effects.
+- [Drums and instruments](instruments.html): the rhythm pad, each drum's sound, instruments, patterns and notes.
+- [Transitions, Effects, My sound](sound.html): how sections hand over, the mix effects, and the sound you play on the keys.
+- [AI assistant](assistant.html): what it does, which services it uses, what it sends. Experimental.
+- [Projects and export](files.html): saving, versions, history, presets, rhythms, export and starting from a recording.
+- [Limits and problems](limits.html): what MusicVisor does not do, and what to do when something goes wrong.
+
+## Sounds and licences
+
+The recorded instruments and drum kits come from libraries released under **CC0 1.0** (public domain dedication): Versilian Studios Chamber Orchestra 2 CE, the Versilian Community Sample Library, Virtuosity Drums and Karoryfer Growlybass. The synthesizer sounds are made inside MusicVisor. The list is in `Sounds\LICENSES.txt`.
