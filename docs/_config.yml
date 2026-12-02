@@ -1,6 +1,6 @@
 title: MusicVisor
 description: "A music generator for Windows and Linux: pick a style, press Generate, then shape the song part by part."
-version: 0.1.0
+version: 0.2.0
 theme_key: musicvisor-docs-theme
 markdown: kramdown
 kramdown:
@@ -22,3 +22,5 @@ nav:
     url: /files.html
   - title: Limits and problems
     url: /limits.html
+  - title: What's new
+    url: /changelog.html

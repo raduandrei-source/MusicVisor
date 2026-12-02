@@ -63,11 +63,12 @@ When you like it, save it with **Project › Save project as...** (Ctrl+S) and u
 
 - [The window](window.html): the top bar, the tabs, the section bar, the keyboard, skins, MIDI Learn and shortcuts.
 - [Song and Timeline](song.html): style, key, cycle, structure, and the whole song as rows of instruments with effects.
-- [Drums and instruments](instruments.html): the rhythm pad, each drum's sound, instruments, patterns and notes.
+- [Drums and instruments](instruments.html): the rhythm pad, each drum's sound, instruments, patterns, and the note grid for writing notes yourself.
 - [Transitions, Effects, My sound](sound.html): how sections hand over, the mix effects, and the sound you play on the keys.
 - [AI assistant](assistant.html): what it does, which services it uses, what it sends. Experimental.
 - [Projects and export](files.html): saving, versions, history, presets, rhythms, export and starting from a recording.
 - [Limits and problems](limits.html): what MusicVisor does not do, and what to do when something goes wrong.
+- [What's new](changelog.html): the changes in each version.
 
 ## Sounds and licences
 
