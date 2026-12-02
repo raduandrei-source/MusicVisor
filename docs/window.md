@@ -45,7 +45,7 @@ The line with two round handles at the end of the bar is the **ending fade** of 
 
 ## Keyboard
 
-The piano keyboard at the bottom plays the sound chosen on the **My sound** tab. Click its keys with the mouse, or play your MIDI keyboard. The last notes you played can become the chorus melody (**Use my notes** on the Song tab), and **Record** writes what you play into a part.
+The piano keyboard at the bottom plays the sound chosen on the **My sound** tab. Click its keys with the mouse, or play your MIDI keyboard. The last notes you played can become the melody of the song (**Use my notes** on the Song tab), and **Record** writes what you play into a part.
 
 If your keyboard also makes its own sound, switch its **Local Control** off, so you hear only MusicVisor.
 

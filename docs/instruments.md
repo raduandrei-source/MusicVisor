@@ -96,6 +96,22 @@ The note view shows the notes of the selected section, bar by bar, with the chor
 
 To play the notes yourself instead, open the tab and press **Record** (or **R**): the song starts and what you play on your keyboard replaces the old notes of this part.
 
+### Note grid
+
+**Note grid** (next to **Lock**) shows one bar of the part as a table of squares. You can write notes there with a few clicks instead of playing them. Each row is a note of the scale, with the tonic in bold. Each column is a stretch of time. The beats are numbered inside each group of the cycle (in 7 beats: 1 2 3 &#124; 1 2 &#124; 1 2), and the groups are shaded in turn.
+
+<figure class="screen"><img class="for-dark" src="img/grid-studio.webp" alt="Note grid of the lead, Studio skin" width="1400" height="778" loading="lazy"><img class="for-light" src="img/grid-paper.webp" alt="Note grid of the lead, Paper skin" width="1400" height="778" loading="lazy"><figcaption>The lead of the chorus in the note grid, squares of 1/16, a cycle of 7 beats (3 + 2 + 2).</figcaption></figure>
+
+- **Click a square** to write a note one square long. **Drag to the right** to make it longer. While you drag, the length is shown next to the mouse (*1/4*, *3/8*, *1/8 T*); it goes away when you let go.
+- **Click a note** to take it away. **Shift+click** makes it an accent.
+- **Grid** sets the size of a square, from **1** (a whole note) through **1/2**, **1/4**, **1/8** (one beat) and **1/16** to **1/32**. **Triplet** puts three squares in the time of two, for swing or three against two (shown as *T*). The squares start again at every group of the cycle, so the last square of a group can be shorter.
+- The row of chords on top shows the chord of each bar, in the colour of its degree. Click a bar to see it. Click it again, or right-click, to choose another chord of the key; the parts that are not locked are written again on it. **Let Generate choose the chords again** gives the choice back. The intro plays the chords of the verse, the outro those of the chorus. On the Song tab, your chords are marked *(yours)*.
+- **Write:** says what a click changes: **this bar only**, **every bar of this section**, or **every bar, on its chord** (the same shape, moved to the chord of each bar).
+- **<** and **>** move between the bars. **Bar...** copies the bar to the other bars (as it is, or on their chords) or clears it.
+- **Use as my motif** builds the melody of the whole song from the notes of this bar, with their rhythm: the chorus plays it as written, the verse moves it onto each chord, the bridge plays it upside down and twice as slowly.
+
+A part written in the grid is locked, so **Generate** keeps it. The drums keep their own pad, in sixteenths.
+
 <figure class="screen"><img class="for-dark" src="img/pad-studio.webp" alt="Pad tab, Studio skin" width="1400" height="778" loading="lazy"><img class="for-light" src="img/pad-paper.webp" alt="Pad tab, Paper skin" width="1400" height="778" loading="lazy"><figcaption>Pad: long held chords, here with distortion, a filter and crush, one octave down.</figcaption></figure>
 
 ## The instrument menu

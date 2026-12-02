@@ -7,7 +7,7 @@ title: Limits and problems
 
 - **It is not a full music studio.** It writes and plays five parts (plus up to six extra instruments) from its own sounds. It does not record audio or vocals, and it does not mix tracks from other programs.
 - **It does not copy music.** Starting from a recording takes only the tempo, key, style and drum rhythm; the notes are always newly written.
-- **Notes are edited in blocks, not one by one.** You select notes or drum hits and ask for a new proposal, a variation or a deletion, or you play them in with **Record**. There is no pencil for drawing single notes.
+- **Single notes are written in the [note grid](instruments.html#note-grid)**, one bar at a time, down to 1/32 and triplets. The drums are written on sixteenths. There is no score view with staff notation.
 - **Sections are 4 or 8 bars long**, at most 12 sections in a song.
 - **Rhythm cycles** are 6, 7, 8, 10 or 12 beats per bar, each beat an eighth note.
 - **Windows** (10 and 11, 64-bit) **and Linux** (64-bit x86, glibc 2.35 or newer), as a standalone application and as a VST3 instrument. No macOS, no ARM Linux.

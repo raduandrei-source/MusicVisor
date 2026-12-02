@@ -38,7 +38,7 @@ The section buttons are the song in order, with their length in bars (*Chorus 8*
 |---|---|
 | **Variation** | How much the parts change from bar to bar and between sections. Low: steady and repetitive. High: more fills, more changes |
 | **Fullness** | Above a certain level each part is doubled an octave higher, more quietly. The chords double first, the bass last |
-| **Use my notes** | Builds the chorus melody from the last notes you played on the keyboard. **Clear** forgets them. The line under the buttons shows what was kept |
+| **Use my notes** | Builds the melody from the last notes you played on the keyboard, or from a bar you chose with **Use as my motif** in a [note grid](instruments.html#note-grid). The chorus plays the motif, the verse moves it onto each chord, the bridge turns it upside down. **Clear** forgets it. The line under the buttons shows what was kept |
 | **Drums**, **Bass**, **Chords**, **Lead**, **Pad** | The volume of each part |
 
 ## Timeline tab
