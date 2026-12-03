@@ -3,6 +3,28 @@ layout: page
 title: What's new
 ---
 
+## 0.3.0 (3 December 2026)
+
+### Longer songs, flexible sections
+
+- **[Length](song.html#structure)** on the Song tab: from 30 seconds to 15 minutes. The structure is built again to last that long, always ending on a chorus. **Intro** and **Outro** can be 4, 8, 16 or 32 bars; 8 bars play all their chords once.
+- Sections can be 4 to 32 bars long. A section longer than 8 bars plays its chords again.
+- In the [section bar](window.html#editing-sections-in-the-bar): drag a section to move it, drag its right edge to make it longer or shorter (in steps of 4 bars). Right-click a section: **Insert a copy before / after**, a variation, its length.
+- The mouse wheel [zooms](window.html#zoom) the section bar and the Timeline; **Ctrl** + wheel moves along the song. The music keeps playing.
+- The [song's length](window.html#song-clock) is shown next to the MusicVisor name. While playing it shows the time left; click it for the time played, double-click it to type a new length.
+
+### Transitions
+
+- **[Style](sound.html#styles)** chooses the family Auto picks from: **Varied**, **Drum fills**, **Build-ups**, **Soft** (no rising noise), **Breaks**, **Hand drums**.
+- Each hand-over has an **On** / **Off** button ([Between the sections](sound.html#between-the-sections)); **All on**, **All off** and **Set every one** change them all at once.
+- The Drums tab has the transitions along the bottom: on/off, style and riser level.
+- **[Starting fade](window.html#fades)**: the song can rise from silence over its first bars. Drag its handle in the section bar, or right-click the bar for its curve.
+
+### Other
+
+- Options, Play, Record and Generate have small pictures and explanations.
+- Blender add-on: **Length**, **Intro** and **Outro** in the Structure step, sections of 4 to 32 bars, the transition **Style**, **All on (Auto)** / **All off** and the **Starting fade**.
+
 ## 0.2.0 (2 December 2026)
 
 ### Write notes with a few clicks

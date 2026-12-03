@@ -7,7 +7,7 @@ Each part has its own tab: **Drums**, **Bass**, **Chords**, **Lead** and **Pad**
 
 ## Drums tab
 
-<figure class="screen"><img class="for-dark" src="img/drums-studio.webp" alt="Drums tab, Studio skin" width="1400" height="884" loading="lazy"><img class="for-light" src="img/drums-paper.webp" alt="Drums tab, Paper skin" width="1400" height="884" loading="lazy"><figcaption>The kit, each drum's sound, and the rhythm pad with one bar of the chorus in a 7-beat cycle.</figcaption></figure>
+<figure class="screen"><img class="for-dark" src="img/drums-studio.webp" alt="Drums tab, Studio skin" width="1400" height="986" loading="lazy"><img class="for-light" src="img/drums-paper.webp" alt="Drums tab, Paper skin" width="1400" height="986" loading="lazy"><figcaption>The kit, each drum's sound, the rhythm pad with one bar of the chorus in a 7-beat cycle, and the transitions along the bottom.</figcaption></figure>
 
 ### Kit
 

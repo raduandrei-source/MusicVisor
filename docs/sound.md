@@ -13,20 +13,41 @@ Three tabs shape how the song sounds as a whole: **Transitions** (how each secti
 
 | Setting | Meaning |
 |---|---|
-| **Transitions** | On or off for the whole song (the same switch as on the Song tab) |
+| **Transitions** | On or off for the whole song (the same switch as on the Song and Drums tabs) |
+| **Style** | The family **Auto** picks from (see below) |
 | **Length** | How early the hand-over starts: **One beat**, **Half a bar**, **One bar**, **Two bars** |
 | **Intensity** | Makes rolls, sweeps and risers stronger |
-| **Riser level** | The volume of the risers |
+| **Riser level** | The volume of the rising noise of the risers and build-ups. **0 %** silences it and keeps the rest of the hand-over |
 | **Impact** | A deep thud on the first beat after a build |
+| **Starting fade** | How many bars the song rises from silence at the start (**Off** to 16 bars). The same fade is drawn at the start of the section bar |
 | **Ending fade** | How many bars the song fades out at the end (**Off** to 16 bars). The same fade is drawn at the end of the section bar |
+
+### Styles
+
+| Style | What Auto picks |
+|---|---|
+| **Varied** | A bit of everything; a full build-up before the first chorus |
+| **Drum fills** | Only the drums: short and long fills, three-times phrases, rolls, clap builds, stutters |
+| **Build-ups** | Build-ups, risers, pitch risers, cymbal swells and sweeps; a full build-up before the first chorus |
+| **Soft** | No rising noise and no rolls: the sound opens, darkens or echoes, with a short fill now and then |
+| **Breaks** | The music stops for a moment: silence, drops, tape stops, half-time bars, an extra beat or bar |
+| **Hand drums** | Hand-drum fills, three-times phrases and clap builds |
+
+The style changes only the hand-overs set to **Auto (varies)**. The same **Transitions**, **Style** and **Riser level** are also along the bottom of the [Drums tab](instruments.html#drums-tab).
 
 ### Between the sections
 
-One row per hand-over (*2. Verse > Chorus*). **Auto (varies)** picks a build-up before the first chorus and varies the rest. Or choose one yourself:
+One row per hand-over (*2. Verse > Chorus*). **Auto (varies)** picks one from the chosen style. Or choose one yourself:
 
 None, Short fill, Long fill, Three-times phrase, Hand-drum fill, Build-up, Riser, Sweep up, Sweep down, Silence, Drop, Stutter, Echo out, Cymbal swell, Tape stop, Accelerating roll, Clap build, Extra beat of silence, Pitch riser, Downlifter, Half-time bar, Extra bar (drums alone).
 
 **Hear** plays the last two bars of that section and the hand-over.
+
+- The **On** / **Off** button at the start of each row switches that hand-over off (**None**) or back on, with what it had before.
+- **All on** and **All off** do the same for every row. **Set every one** gives every hand-over the same transition.
+- **Transitions Off** in the left panel silences them all without changing the rows.
+
+The rising noise between two sections (for example from the intro into the verse) is the riser of a **Build-up**, **Riser** or **Pitch riser**. To remove it: set **Riser level** to 0 %, choose the style **Soft**, or switch that row off.
 
 ## Effects tab
 

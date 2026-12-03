@@ -11,10 +11,10 @@ Everything in MusicVisor is in one window: a top bar with the main buttons, a ro
 
 | Button | What it does |
 |---|---|
-| **Options** | Skins, the sound card and MIDI keyboard settings, and **Open the MusicVisor folder** |
-| **Play** | Plays or stops the song (space bar) |
-| **Record** | Starts the song and writes what you play on your keyboard into the open instrument, replacing its old notes. With no instrument tab open it records the lead. Shortcut: **R** |
-| **Generate** | Writes a new song in the chosen style. Parts that are locked or muted are kept as they are |
+| **Options** (gear) | Skins, the sound card and MIDI keyboard settings, and **Open the MusicVisor folder** |
+| **Play** (triangle; a square while playing) | Plays or stops the song (space bar) |
+| **Record** (red dot) | Starts the song and writes what you play on your keyboard into the open instrument, replacing its old notes. With no instrument tab open it records the lead. Shortcut: **R** |
+| **Generate** (stars) | Writes a new song in the chosen style. Parts that are locked or muted are kept as they are |
 | *Style and cycle* | The text after Generate shows the style and the rhythm cycle, for example *Techno - 7 beats: 3 + 2 + 2* |
 | **Project** | Undo, versions of this song, saving and opening projects, earlier generated songs, presets and rhythms. See [Projects and export](files.html) |
 | **Export** | Saves the song as audio. See [Export](files.html#export) |
@@ -39,9 +39,29 @@ A right-click on the tab of an instrument (Drums, Bass, Chords, Lead, Pad) opens
 
 ## Section bar
 
-The coloured bar under the tabs is the whole song: one block per section, coloured by kind (intro, verse, chorus, bridge, outro). Click or drag in it to move the play position. The tabs for the parts show the section that is selected here or on the Song tab, and they say so under the instrument ("Showing the chorus").
+The coloured bar under the tabs is the whole song: one block per section, coloured by kind (intro, verse, chorus, bridge, outro). Click in it to move the play position. The tabs for the parts show the section that is selected here or on the Song tab, and they say so under the instrument ("Showing the chorus"). A block too narrow for its name shows only the first letter; point at it for the name, start and length.
 
-The line with two round handles at the end of the bar is the **ending fade** of the song. The left handle is where the fade begins, the right one where the music is silent; both move in whole bars, up to 16 bars from the end. **Right-click** the bar to choose the curve of the fade (**Straight**, **Slow start**, **Fast start**, **Smooth (S-curve)**) or **No fade**. The same length is on the Transitions tab as **Ending fade**. Each instrument can also have its own fade, on its row of the [Timeline](song.html#timeline-tab).
+### Editing sections in the bar
+
+- **Drag a section** left or right to move it: a line shows where it will go.
+- **Drag the right edge** of a section to make it longer or shorter. It snaps to steps of 4 bars (half a round of chords), from 4 to 32 bars; the new length is shown while you drag.
+- **Right-click a section** for the same menu as **Edit section** on the Song tab: kind, length, **Insert a copy before / after**, a variation, a new proposal, **Remove it**. The two fades of the song are in the same menu.
+
+### Zoom
+
+With many sections the blocks get narrow. Turn the **mouse wheel** over the bar to zoom in around the mouse, and **Ctrl** + wheel (or a sideways scroll) to move along the song. Zooming never moves the play position or stops the music. The Timeline tab follows the same zoom. Zoom out completely to see the whole song again. While you are zoomed in on another part of the song, the play cursor is hidden.
+
+### Fades
+
+The line with two round handles at the end of the bar is the **ending fade** of the song. The left handle is where the fade begins, the right one where the music is silent; both move in whole bars, up to 16 bars from the end. Each instrument can also have its own ending fade, on its row of the [Timeline](song.html#timeline-tab).
+
+The line at the start of the bar is the **starting fade**: the song rises from silence up to its handle. Drag the handle to make it longer or shorter (1 to 16 bars).
+
+**Right-click** the bar and open **Starting fade of the song** or **Ending fade of the song** to choose the curve (**Straight**, **Slow start**, **Fast start**, **Smooth (S-curve)**) or **No fade**; the starting fade also offers 1, 2, 4 or 8 bars. The same lengths are on the Transitions tab as **Starting fade** and **Ending fade**.
+
+### Song clock
+
+The time next to the MusicVisor name is the length of the whole song. While it plays, it counts down the time left; **click** it to see the time played instead, click again to go back. **Double-click** it to type a new length (*3:30*, *4* for four minutes, or *200s*): the structure is built again to last about that long, as with **Length** on the Song tab.
 
 ## Keyboard
 

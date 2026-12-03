@@ -25,12 +25,21 @@ The **Song** tab sets what the whole song is: style, key, rhythm cycle, structur
 
 ### Structure
 
-The section buttons are the song in order, with their length in bars (*Chorus 8*). Click one to jump there; the part tabs then show that section.
+The section buttons are the song in order, with their length in bars (*Chorus 8*). Click one to jump there; the part tabs then show that section. Point at a button to see when the section starts and how long it lasts. A long song has more buttons than fit: the list scrolls, and it follows the section that is playing.
 
-- **Edit section** changes the selected section: **Make it:** Intro, Verse, Chorus, Bridge or Outro; **4 bars** or **8 bars**; **Add a section after it**; **Remove it**; **Back to the default song structure** (Intro 4, Verse 8, Chorus 8, Verse 8, Chorus 8, Bridge 8, Chorus 8, Outro 8).
+- **Edit section** changes the selected section (the same menu opens with a right-click on the [section bar](window.html#section-bar)):
+  - **Make it:** Intro, Verse, Chorus, Bridge or Outro.
+  - **Length:** 4, 8, 16, 24 or 32 bars. 8 bars play all the chords of the section once; 16 bars play them twice, 4 bars play half of them.
+  - **Insert a copy before** or **Insert a copy after**.
+  - **Variation of every chorus** (or verse, bridge...): the parts that are not locked play a slightly different version. **New proposal for every chorus** writes them again. Sections of the same kind share their notes, so the change is heard in all of them.
+  - **Remove it**, or **Back to the default song structure** (Intro 4, Verse 8, Chorus 8, Verse 8, Chorus 8, Bridge 8, Chorus 8, Outro 8).
 - **Loop section** repeats the selected section instead of playing the whole song. Useful while you work on one part.
 - **Transitions** switches the hand-overs between sections on or off. They are set on the [Transitions tab](sound.html#transitions-tab).
-- The line under it shows the chords of the selected section, for example *Chords of the chorus: D#m > F# > C# > Cdim*.
+- **Length** is how long the whole song lasts at its tempo, from 30 seconds to 15 minutes. When you let go of the bar, the structure is built again to last that long: verses and choruses in turn, with a bridge now and then, always ending on a chorus. The bar shows the time and the number of bars (*3:00 (96 bars)*).
+- **Intro** and **Outro**: how many bars the song opens and ends with (**None**, 4, 8, 16 or 32). 8 bars play all the chords of the section once.
+- The line under them shows the chords of the selected section, for example *Chords of the chorus: D#m > F# > C# > Cdim*.
+
+The length of the song is also shown next to the MusicVisor name, left of the section bar. See [Song clock](window.html#song-clock).
 
 ### Feel and mix
 
@@ -83,4 +92,6 @@ For a cycle effect the help text says how many bars make a clean landing on the 
 
 ### Fades of each instrument
 
-Each row ends with the same two fade handles as the section bar. Move them to give one instrument its own ending fade; right-click for the curve, **No fade for this instrument**, **The same as the song's fade** or **Reset all individual fades**. While any instrument has its own fade, the song's fade in the section bar is greyed out.
+The wheel zooms here too, as in the [section bar](window.html#zoom): the wheel over the rows zooms around the mouse, **Ctrl** + wheel moves along the song. Over the names on the left the wheel scrolls the rows.
+
+Each row ends with the same two fade handles as the section bar. Move them to give one instrument its own ending fade; right-click for the curve, **No fade for this instrument**, **The same as the song's fade** or **Reset all individual fades**. While any instrument has its own fade, the song's fade in the section bar is greyed out. The starting fade of the song is drawn at the start of every row.
