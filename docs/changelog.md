@@ -3,6 +3,21 @@ layout: page
 title: What's new
 ---
 
+## 0.4.0 (5 December 2026)
+
+### Play along with your own recording
+
+- **[Project › Your own recording › Add my recording to the song...](recording.html#add-your-recording)**: a song you played yourself, without a metronome (voice, guitar, piano, harmonium, organ), becomes one more row of the Timeline. The song follows its beats, also where you sped up or slowed down.
+- The beats are kept even: one steady tempo when it fits your playing, otherwise a tempo that changes slowly, each checked against the notes of the recording. The recording's loudness is evened out and the accompaniment steps back while it plays, so your playing stays in front.
+- The bars are followed through the whole song: a held note heard as two beats, or a beat missed, no longer moves the bars for the rest of it. The cycle list also offers the most likely cycle half a bar later, for a melody whose lines start in the middle of the bar.
+- The tuning of the recording is heard: a voice or an old recording a little above or below A 440 gets its key right, and the accompaniment is tuned to it.
+- MusicVisor listens to it on your computer and says what it heard: the tempo and how far it moved, the key, the cycle (with other likely cycles to choose from), a chord on every bar and the sections.
+- **Make the accompaniment** writes a song on what was found. Tell it what you play (guitar or piano, voice, both, organ or harmonium) and that part stays silent. Use the key, chords and sections, only the key and chords, or only the beats. One **Ctrl+Z** takes it all back.
+- **[Tap the beat](recording.html#tap-the-beat)**, for organ, harmonium or very free playing: press the space bar on the beats while the recording plays. A minute of taps is enough; each tap is moved onto its note.
+- The [recording row](recording.html#the-recording-row): **M** and **S**, drag it to line it up, and a menu with volume, moving by 10 ms, 50 ms or a beat, the song as long as the recording, and a steady tempo.
+- **Export** includes the recording, and with one file per instrument it gets its own file, *My recording*. A project remembers the recording and its beats; if the file was moved, **Find the file...** shows MusicVisor where it is.
+- Blender add-on: the **Your Recording** step, with the same listening, choices and accompaniment. **Tap the Beat** opens the MusicVisor window.
+
 ## 0.3.0 (3 December 2026)
 
 ### Longer songs, flexible sections

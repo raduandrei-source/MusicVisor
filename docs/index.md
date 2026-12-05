@@ -18,6 +18,7 @@ It is made for people who are not sound designers: everything starts from styles
 - **Recorded instruments** (51, from piano and strings to kalimba, mbira and didgeridoo), **drum kits**, and a built-in **FM synthesizer** that also reads DX7 sound banks (`.syx`).
 - **Effects** for the whole mix, and effects that change one part for a few bars on the Timeline.
 - **Export** to WAV, FLAC, MP3, OGG or AIFF, with one file per instrument if you want them.
+- **[Your own recording](recording.html)** <span class="tag">New in 0.4.0</span>: a song you played or sang without a metronome becomes a row of the Timeline. MusicVisor finds its beats, key, chords and sections and writes an accompaniment that follows it.
 - **MIDI keyboard** support with MIDI Learn: connect any knob of your keyboard to any control.
 - An **AI assistant** <span class="tag">Experimental</span> that makes changes you describe in your own words.
 - **Skins**: Midnight, Studio, Paper, Black Paper, Terminal, Pixel, and your own.
@@ -63,6 +64,7 @@ When you like it, save it with **Project › Save project as...** (Ctrl+S) and u
 
 - [The window](window.html): the top bar, the tabs, the section bar, the keyboard, skins, MIDI Learn and shortcuts.
 - [Song and Timeline](song.html): style, key, cycle, structure, and the whole song as rows of instruments with effects.
+- [Your own recording](recording.html): play along with a song you recorded yourself, and let MusicVisor accompany it.
 - [Drums and instruments](instruments.html): the rhythm pad, each drum's sound, instruments, patterns, and the note grid for writing notes yourself.
 - [Transitions, Effects, My sound](sound.html): how sections hand over, the mix effects, and the sound you play on the keys.
 - [AI assistant](assistant.html): what it does, which services it uses, what it sends. Experimental.

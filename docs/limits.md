@@ -5,10 +5,10 @@ title: Limits and problems
 
 ## What MusicVisor does not do
 
-- **It is not a full music studio.** It writes and plays five parts (plus up to six extra instruments) from its own sounds. It does not record audio or vocals, and it does not mix tracks from other programs.
-- **It does not copy music.** Starting from a recording takes only the tempo, key, style and drum rhythm; the notes are always newly written.
+- **It is not a full music studio.** It writes and plays five parts (plus up to six extra instruments) from its own sounds. It does not record audio or vocals. It plays [one recording of your own](recording.html) along with the song, but it does not mix several tracks from other programs.
+- **It does not copy music.** Starting from a recording takes only the tempo, key, style and drum rhythm; the notes are always newly written. [Your own recording](recording.html) gives its beats, chords and sections to the accompaniment, never its notes.
 - **Single notes are written in the [note grid](instruments.html#note-grid)**, one bar at a time, down to 1/32 and triplets. The drums are written on sixteenths. There is no score view with staff notation.
-- **Sections are 4 or 8 bars long**, at most 12 sections in a song.
+- **Sections are 4 to 32 bars long** (in steps of 4), at most 128 sections in a song, up to about 15 minutes.
 - **Rhythm cycles** are 6, 7, 8, 10 or 12 beats per bar, each beat an eighth note.
 - **Windows** (10 and 11, 64-bit) **and Linux** (64-bit x86, glibc 2.35 or newer), as a standalone application and as a VST3 instrument. No macOS, no ARM Linux.
 - The **AI assistant** is experimental. See [AI assistant](assistant.html).
@@ -35,6 +35,7 @@ The Linux version is the same program. What differs:
 | Only synth sounds, no recorded instruments | The `Sounds` folder is missing. Copy it to `Documents\MusicVisor\Sounds` (Linux: `~/Documents/MusicVisor/Sounds`, or run `./install.sh`). The standalone application also finds it next to `MusicVisor.exe`; the VST3 plug-in only in Documents |
 | "Windows protected your PC" when starting MusicVisor.exe | Click **More info**, then **Run anyway**. Windows shows this for new programs it does not know yet |
 | A part is missing from the exported files | It is muted. Press **Unmute all** in the Export window |
+| The accompaniment does not follow my recording | See [When the result is not right](recording.html#when-the-result-is-not-right) |
 | Generate changed a part I wanted to keep | Press **Lock** on that part's tab before you generate. **Ctrl+Z** brings the old song back |
 | Changing the key (or scale, or cycle) rewrote my song | These settings write the song again, including locked parts. **Ctrl+Z**, or **Project › Versions of this song** |
 | The DAW does not find MusicVisor | Copy `MusicVisor.vst3` to `C:\Program Files\Common Files\VST3` (Linux: `~/.vst3`) and let the DAW scan for plug-ins again |

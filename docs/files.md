@@ -17,6 +17,7 @@ The **Project** button in the top bar holds everything about keeping and finding
 | **Earlier generated songs** | The last 40 songs made with **Generate**, kept automatically. Each one can be opened as it was (**Open**) or as a variation (**Open a variation of it**) |
 | **Save song preset...** / **Load song preset** | A song (style, sounds, effects and notes) kept in a list of your own, in `Documents\MusicVisor\Presets` |
 | **Save rhythm...** / **Load rhythm into the chorus** | The drum pattern of the selected section (here the chorus), in `Documents\MusicVisor\Rhythms` |
+| **Your own recording** | **Add my recording to the song...**, **Find the beats and chords of my recording...**, **Remove my recording from the song**. See [Your own recording](recording.html) |
 | **Take tempo, key and drum rhythm from an audio file...** | See [Start from a recording](#start-from-a-recording) |
 | **Open the presets folder** | Opens `Documents\MusicVisor\Presets` |
 
@@ -49,6 +50,8 @@ The window remembers the format, the quality and the choice of files.
 - the **kick, snare and hat rhythm**, copied to the verse and the chorus. The drums are then locked, so **Generate** keeps them.
 
 A short report says what was found. Everything else is newly written: nothing is copied from the recording itself.
+
+To play along with a song you recorded yourself, and keep it in the song, use [Your own recording](recording.html) instead.
 
 ## Where things are kept
 
